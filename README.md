@@ -247,6 +247,7 @@
 * [Dig web interface - online dns lookup tool](https://www.digwebinterface.com/)
 * [Nameserver Predelegation Check Webinterface](https://www.denic.de/service/tools/nast/)
 * [DNS Toys](https://www.dns.toys/)
+* [DNSai - free DNS, WHOIS and email-authentication (SPF/DKIM/DMARC) lookup tools](https://dnsai.com/dns-tools/)
 
 # Papers/Publications
 
